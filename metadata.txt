@@ -1,0 +1,14 @@
+[general]
+name=TopoContour
+description=Generate cartographic contours and automatically generated soft shaded relief from DEM layers in QGIS.
+version=1.0.1
+qgisMinimumVersion=3.40
+qgisMaximumVersion=3.99
+author=TopoContour
+email=
+about=Extract contours, classify and label index contours, apply bounded adaptive smoothing and optional readability filters, and add editable styled contours and aligned soft hillshade by default to the active project.
+category=Raster
+icon=icon.png
+experimental=False
+deprecated=False
+hasProcessingProvider=False
